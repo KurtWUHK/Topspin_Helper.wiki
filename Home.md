@@ -1,5 +1,3 @@
-Welcome to the TopSpin_script_for_graphic_report wiki!
-
 This project include two python scripts and two TopSpin layouts. To use them, you have to download and put the scripts into "(...TopSpin_DIR)\exp\stan\nmr\py\user". And put the layout files into "(...TopSpin_DIR)\plot\layouts". You can also create your own layout, and change their name as "H.xwp" and "C.xwp".
 
 Open your spectrum by TopSpin. Before generating report, you have to process your spectrum manually. Especially, the peaks must be picked.
